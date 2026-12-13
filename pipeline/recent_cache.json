@@ -5715,7 +5715,7 @@
    "id": "0de6bd83-084d-4141-9323-9be80ba87465",
    "name": "India vs Sri Lanka, 1st ODI, Sri Lanka tour of India, 2026",
    "matchType": "odi",
-   "status": "Match starts at Dec 13, 08:30 GMT",
+   "status": "Sri Lanka need 231 runs",
    "venue": "ACA-VDCA Cricket Stadium, Visakhapatnam",
    "date": "2026-12-13",
    "dateTimeGMT": "2026-12-13T08:30:00",
@@ -5725,7 +5725,7 @@
    ],
    "score": null,
    "matchEnded": false,
-   "matchStarted": false
+   "matchStarted": true
   },
   "in_cricsheet": false
  }
