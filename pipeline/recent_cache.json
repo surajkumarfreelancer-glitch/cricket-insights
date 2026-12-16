@@ -6388,7 +6388,7 @@
    "id": "09dba477-11e4-436f-888a-f50d835de2be",
    "name": "India vs Sri Lanka, 2nd ODI, Sri Lanka tour of India, 2026",
    "matchType": "odi",
-   "status": "Sri Lanka opt to bowl",
+   "status": "India won by 96 runs",
    "venue": "M. Chinnaswamy Stadium, Bengaluru",
    "date": "2026-12-16",
    "dateTimeGMT": "2026-12-16T08:30:00",
@@ -6397,9 +6397,9 @@
     "Sri Lanka"
    ],
    "score": null,
-   "matchEnded": false,
+   "matchEnded": true,
    "matchStarted": true
   },
-  "in_cricsheet": false
+  "in_cricsheet": true
  }
 }
