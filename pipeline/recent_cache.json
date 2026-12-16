@@ -6381,5 +6381,25 @@
   ],
   "winner": "Sri Lanka",
   "final": true
+ },
+ "09dba477-11e4-436f-888a-f50d835de2be": {
+  "tries": 0,
+  "match": {
+   "id": "09dba477-11e4-436f-888a-f50d835de2be",
+   "name": "India vs Sri Lanka, 2nd ODI, Sri Lanka tour of India, 2026",
+   "matchType": "odi",
+   "status": "Match starts at Dec 16, 08:30 GMT",
+   "venue": "M. Chinnaswamy Stadium, Bengaluru",
+   "date": "2026-12-16",
+   "dateTimeGMT": "2026-12-16T08:30:00",
+   "teams": [
+    "India",
+    "Sri Lanka"
+   ],
+   "score": null,
+   "matchEnded": false,
+   "matchStarted": false
+  },
+  "in_cricsheet": false
  }
 }
