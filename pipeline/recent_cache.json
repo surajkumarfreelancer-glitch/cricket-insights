@@ -2401,26 +2401,6 @@
   },
   "in_cricsheet": true
  },
- "f6ac293e-72ae-434e-aabc-dec0bdcc2114": {
-  "tries": 0,
-  "match": {
-   "id": "f6ac293e-72ae-434e-aabc-dec0bdcc2114",
-   "name": "India vs West Indies, 5th T20I, West Indies tour of India, 2026",
-   "matchType": "odi",
-   "status": "No result due to rain",
-   "venue": "M.Chinnaswamy Stadium, Bengaluru",
-   "date": "2026-10-17",
-   "dateTimeGMT": "2026-10-17T13:30:00",
-   "teams": [
-    "India",
-    "West Indies"
-   ],
-   "score": null,
-   "matchEnded": true,
-   "matchStarted": true
-  },
-  "in_cricsheet": true
- },
  "8f6dadd6-2ac1-48b7-bfd4-a07ac156ca1b": {
   "tries": 1,
   "match": {
