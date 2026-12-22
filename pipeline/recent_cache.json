@@ -1600,26 +1600,6 @@
   },
   "in_cricsheet": false
  },
- "68be7da0-0e0a-4009-bca0-5a76dcc1d564": {
-  "tries": 0,
-  "match": {
-   "id": "68be7da0-0e0a-4009-bca0-5a76dcc1d564",
-   "name": "New Zealand vs India, 1st T20I, India tour of New Zealand 2026",
-   "matchType": "t20",
-   "status": "India won by 4 wkts",
-   "venue": "Hagley Oval, Christchurch",
-   "date": "2026-10-22",
-   "dateTimeGMT": "2026-10-22T07:00:00",
-   "teams": [
-    "New Zealand",
-    "India"
-   ],
-   "score": null,
-   "matchEnded": true,
-   "matchStarted": true
-  },
-  "in_cricsheet": true
- },
  "936348e9-608f-4ca8-9cc5-5d3082ab0b90": {
   "tries": 0,
   "match": {
@@ -6401,5 +6381,25 @@
    "matchStarted": true
   },
   "in_cricsheet": true
+ },
+ "5c4e90b8-1b4a-40b4-bf1d-6e524b5cd3bc": {
+  "tries": 1,
+  "match": {
+   "id": "5c4e90b8-1b4a-40b4-bf1d-6e524b5cd3bc",
+   "name": "India vs Sri Lanka, 1st T20I, Sri Lanka tour of India, 2026",
+   "matchType": "t20",
+   "status": "India won by 5 wkts",
+   "venue": "Niranjan Shah Stadium, Khandheri, Rajkot",
+   "date": "2026-12-22",
+   "dateTimeGMT": "2026-12-22T13:30:00",
+   "teams": [
+    "India",
+    "Sri Lanka"
+   ],
+   "score": null,
+   "matchEnded": true,
+   "matchStarted": true
+  },
+  "in_cricsheet": false
  }
 }
