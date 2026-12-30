@@ -2321,26 +2321,6 @@
   "winner": "India",
   "final": true
  },
- "2445a90a-eef7-467e-8cb6-75c4203a8e2c": {
-  "tries": 0,
-  "match": {
-   "id": "2445a90a-eef7-467e-8cb6-75c4203a8e2c",
-   "name": "New Zealand vs India, 4th T20I, India tour of New Zealand 2026",
-   "matchType": "t20",
-   "status": "New Zealand won by 87 runs",
-   "venue": "Eden Park, Auckland",
-   "date": "2026-10-30",
-   "dateTimeGMT": "2026-10-30T07:00:00",
-   "teams": [
-    "New Zealand",
-    "India"
-   ],
-   "score": null,
-   "matchEnded": true,
-   "matchStarted": true
-  },
-  "in_cricsheet": true
- },
  "8f6dadd6-2ac1-48b7-bfd4-a07ac156ca1b": {
   "tries": 1,
   "match": {
