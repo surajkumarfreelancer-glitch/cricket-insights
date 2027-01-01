@@ -1580,26 +1580,6 @@
   },
   "in_cricsheet": false
  },
- "936348e9-608f-4ca8-9cc5-5d3082ab0b90": {
-  "tries": 0,
-  "match": {
-   "id": "936348e9-608f-4ca8-9cc5-5d3082ab0b90",
-   "name": "New Zealand vs India, 5th T20I, India tour of New Zealand 2026",
-   "matchType": "t20",
-   "status": "New Zealand won by 7 wkts",
-   "venue": "Seddon Park, Hamilton",
-   "date": "2026-11-01",
-   "dateTimeGMT": "2026-11-01T07:00:00",
-   "teams": [
-    "New Zealand",
-    "India"
-   ],
-   "score": null,
-   "matchEnded": true,
-   "matchStarted": true
-  },
-  "in_cricsheet": true
- },
  "c547eb46-2025-413a-b7f2-6d1584daa42f": {
   "tries": 1,
   "match": {
@@ -6340,7 +6320,7 @@
    "matchEnded": true,
    "matchStarted": true
   },
-  "in_cricsheet": false,
+  "in_cricsheet": true,
   "scorecard": [
    {
     "batting": [
@@ -7035,7 +7015,7 @@
    "matchEnded": true,
    "matchStarted": true
   },
-  "in_cricsheet": false,
+  "in_cricsheet": true,
   "scorecard": [
    {
     "batting": [
@@ -7672,7 +7652,7 @@
    "matchEnded": true,
    "matchStarted": true
   },
-  "in_cricsheet": false,
+  "in_cricsheet": true,
   "scorecard": [
    {
     "batting": [
